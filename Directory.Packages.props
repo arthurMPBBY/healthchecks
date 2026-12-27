@@ -126,8 +126,7 @@
     <PackageVersion Include="System.Drawing.Common" Version="9.0.23" />
     <PackageVersion Include="System.Formats.Cbor" Version="11.0.1" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
-    <PackageVersion Include="System.Text.Json" Version="10.0.16" Condition=" '$(TargetFramework)' != 'net10.0' " />
-    <PackageVersion Include="System.Text.Json" Version="11.0.1" Condition=" '$(TargetFramework)' == 'net10.0' " />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.ActiveMq" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.ArangoDb" Version="4.17.0" />
